@@ -1,0 +1,481 @@
+/* ===== ENROLLMENT SECTION ===== */
+
+.enrollment {
+    padding: 5rem 5%;
+    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.enrollment-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Enrollment Banner */
+.enrollment-banner {
+    background: linear-gradient(135deg, var(--primary-orange) 0%, var(--secondary-orange) 100%);
+    border-radius: 25px;
+    padding: 3rem;
+    margin-bottom: 4rem;
+    box-shadow: 0 20px 60px rgba(255, 107, 53, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.enrollment-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 0.5rem 1.2rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 1rem;
+    backdrop-filter: blur(10px);
+}
+
+.enrollment-banner h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.banner-date {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.banner-date strong {
+    font-weight: 800;
+}
+
+/* Limited Seats */
+.limited-seats {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+    z-index: 1;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.seats-icon {
+    font-size: 2.5rem;
+}
+
+.seats-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.seats-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.9);
+    letter-spacing: 1px;
+}
+
+.seats-count {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--white);
+}
+
+/* Pricing Grid */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 4rem;
+}
+
+/* Pricing Card */
+.pricing-card {
+    background: var(--white);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    border-color: var(--primary-orange);
+}
+
+/* Pricing Header */
+.pricing-header {
+    background: var(--primary-orange);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.header-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    backdrop-filter: blur(10px);
+}
+
+.header-icon i {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.pricing-header h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+}
+
+.header-subtitle {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+}
+
+/* Pricing Body */
+.pricing-body {
+    padding: 2.5rem 2rem;
+}
+
+/* Price Main */
+.price-main {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.discount-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+    color: var(--white);
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+}
+
+.discount-icon {
+    font-size: 1rem;
+}
+
+/* Price Display */
+.price-display {
+    margin: 1.5rem 0;
+}
+
+.price-original {
+    margin-bottom: 0.5rem;
+}
+
+.price-original span {
+    font-size: 1rem;
+    color: #999;
+    text-decoration: line-through;
+    font-weight: 600;
+}
+
+.price-current {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.price-current .currency {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-top: 0.5rem;
+}
+
+.price-current .amount {
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--primary-orange) 0%, var(--secondary-orange) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+}
+
+.save-amount {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4f1d4 0%, #b8e6b8 100%);
+    color: #27ae60;
+    padding: 0.5rem 1.2rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* Schedule Info */
+.schedule-info {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.schedule-item i {
+    color: var(--primary-orange);
+    font-size: 1.1rem;
+}
+
+/* Button Select */
+.btn-select {
+    text-decoration: none !important;
+    width: 100%;
+    background: linear-gradient(135deg, var(--primary-orange) 0%, var(--secondary-orange) 100%);
+    color: var(--white) !important;
+    border: none;
+    padding: 1.2rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+}
+
+.btn-select:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(255, 107, 53, 0.4);
+}
+
+/* Enrollment Details */
+.enrollment-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: var(--white);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.detail-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.detail-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 5px 15px rgba(255, 107, 53, 0.2);
+}
+
+.detail-icon.calendar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.detail-icon.location {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.detail-icon.register {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.detail-icon i {
+    font-size: 1.8rem;
+    color: var(--white);
+}
+
+.detail-content h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.detail-content p {
+    font-size: 1rem;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 1024px) {
+    .pricing-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .enrollment-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .enrollment-banner h2 {
+        font-size: 2rem;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .enrollment-details {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .enrollment {
+        padding: 2rem 4%;
+    }
+
+    .enrollment-banner {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .enrollment-banner h2 {
+        font-size: 1.3rem;
+    }
+
+    .banner-date {
+        font-size: 0.85rem;
+    }
+
+    .banner-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 1rem;
+    }
+
+    .limited-seats {
+        padding: 1rem;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .seats-icon {
+        font-size: 1.5rem;
+    }
+
+    .seats-title {
+        font-size: 0.7rem;
+    }
+
+    .seats-count {
+        font-size: 1rem;
+    }
+
+    .pricing-card {
+        border-width: 2px;
+    }
+
+    .pricing-header {
+        padding: 1.2rem;
+    }
+
+    .pricing-header i {
+        font-size: 1.5rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .pricing-header h3 {
+        font-size: 1rem;
+    }
+
+    .pricing-body {
+        padding: 1.2rem;
+    }
+
+    .detail-item {
+        padding: 1.2rem;
+    }
+
+    .detail-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .detail-icon i {
+        font-size: 1.3rem;
+    }
+
+    .detail-content h4 {
+        font-size: 0.95rem;
+    }
+
+    .detail-content p {
+        font-size: 0.85rem;
+    }
+}

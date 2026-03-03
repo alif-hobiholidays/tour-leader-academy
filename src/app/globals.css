@@ -24,3 +24,10 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Pastikan fixed navbar tidak tertutup */
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+}
